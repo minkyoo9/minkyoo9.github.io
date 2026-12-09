@@ -174,7 +174,7 @@ if (experienceTimeline && !experienceTimeline.querySelector("[data-service='revi
   });
 }
 
-const conferencePattern = /\((CCS 2026|ICLR 2026|ACSAC 2026|ACSAC 2025|Security 2025|NAACL 2025 Findings|KDD 2025|Oakland 2024)\)/g;
+const conferencePattern = /\((NDSS 2027|CCS 2026|ICLR 2026|ACSAC 2026|ACSAC 2025|Security 2025|NAACL 2025 Findings|KDD 2025|Oakland 2024)\)/g;
 document.querySelectorAll(".publication-item[data-type='conference'] .pub-venue").forEach((venue) => {
   const formatted = venue.textContent
     .replace(conferencePattern, "<strong>($1)</strong>")

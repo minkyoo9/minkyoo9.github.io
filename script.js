@@ -89,7 +89,7 @@ minorStyle.textContent = `
 document.head.appendChild(minorStyle);
 
 const singleSectionHeadings = [
-  ["research-heading", "Research Interest"],
+  ["research-heading", "Research Interests"],
   ["education-heading", "Education"],
   ["publications-heading", "Publications"],
   ["experience-heading", "Experience"],
